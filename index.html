@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anurag Bansode | Application Security Engineer</title>
+<title>Anurag Bansode | Information Security & Application Security Professional</title>
+
 <meta name="description" content="Application security engineer with fintech experience in web and API security, vulnerability remediation, and security research.">
 <style>
 :root{
@@ -60,47 +61,119 @@ footer{margin-top:70px;color:var(--muted);font-size:.93rem}
 <main class="wrap">
 
 <h1>Anurag Bansode</h1>
-<p class="lead">Application security engineer. I find, fix, and retest vulnerabilities in regulated fintech systems, and I research how to detect attacks on machine-learning pipelines.</p>
+<p class="lead">
+Information Security professional with software development experience in financial services.
+Experienced in vulnerability remediation, security governance, access reviews, secure
+application development, and cybersecurity research. I work with security and engineering
+teams to identify risks, remediate findings, and strengthen security controls in
+regulated environments.
+</p>
+
 <div class="links">
   <a href="mailto:anuragnbansode@gmail.com">anuragnbansode@gmail.com</a>
-  <a href="https://github.com/Anurag-Bansode">github.com/Anurag-Bansode</a>
+  <a href="https://github.com/Anurag-Bansode">GitHub</a>
+  <a href="https://www.linkedin.com/in/anurag-bansode-6a55a2448/">LinkedIn</a>
 </div>
 
 <section class="finding" aria-labelledby="f-title">
   <header>
-    <h2 id="f-title">Response manipulation bypassed KYC validation</h2>
-    <span class="sev">CVSS 10.0 Critical</span>
+    <h2 id="f-title">Security Finding: KYC Validation Bypass</h2>
+    <span class="sev">Critical</span>
   </header>
+
   <dl>
-    <dt>Where</dt><dd>Client onboarding workflow at HDFC Securities</dd>
-    <dt>Impact</dt><dd>The KYC validation step could be skipped by changing what the client sent back to the server.</dd>
-    <dt>Fix</dt><dd>I reproduced it in Burp Suite, then fixed it in application code and server configuration.</dd>
-    <dt>Status</dt><dd>Closed after retesting together with the security team.</dd>
+    <dt>Role</dt>
+    <dd>Reproduced, remediated, and validated a critical finding reported by the Information Security team.</dd>
+
+    <dt>Environment</dt>
+    <dd>Client onboarding workflow within a regulated financial-services application.</dd>
+
+    <dt>Impact</dt>
+    <dd>Validation controls could potentially be bypassed if security checks relied on client-side responses.</dd>
+
+    <dt>Actions Taken</dt>
+    <dd>Reproduced the finding using Burp Suite, implemented remediation through application and configuration changes, and supported reassessment activities.</dd>
+
+    <dt>Outcome</dt>
+    <dd>Remediation was validated and successfully closed following security-team retesting.</dd>
   </dl>
-  <p class="note">The security team reported this finding. My part was reproduction, remediation, and retest.</p>
+
+  <p class="note">
+    This finding was initially identified during a security assessment. My contribution focused on reproduction, remediation, validation, and closure.
+  </p>
 </section>
 
-<h2>Experience</h2>
+<h2>Certifications</h2>
+
+<ul>
+  <li>
+    Information Security Analyst Professional Certificate,
+    EC-Council (Coursera) 
+  </li>
+    <li>
+    DPDP Act Foundations, FOTTCA 
+  </li>
+</ul>
+<h2>Selected Security Work</h2>
 
 <div class="job">
-  <h3>Developer, HDFC Securities</h3>
-  <p class="meta">Mumbai | Aug 2022 to Aug 2024</p>
+  <h3>Vulnerability Remediation</h3>
   <ul>
-    <li>Reproduced and retested security-team findings across 2 internal applications and 30+ APIs with Burp Suite, including additional medium and low severity issues.</li>
-    <li>Tested the NPS platform against OWASP Top 10 and PFRDA requirements, identified 8 findings (including server version disclosure), and supported remediation.</li>
-    <li>Designed ONEKYC, a proof-of-concept centralized onboarding system for client verification and KYC compliance, hosted on AWS.</li>
-    <li>Developed and secured the NRI Client Onboarding platform.</li>
+    <li>Reproduced and remediated application security findings reported by internal security teams and external assessors.</li>
+    <li>Validated fixes through testing and coordinated reassessment activities.</li>
+    <li>Supported remediation of critical and medium-risk findings affecting customer onboarding workflows and APIs.</li>
   </ul>
 </div>
 
 <div class="job">
-  <h3>Website Development Club Lead, IIIT Tiruchirappalli</h3>
-  <p class="meta">Part-time | Dec 2024 to May 2026</p>
+  <h3>Access Governance & Security Reviews</h3>
   <ul>
-    <li>Carried out the institute’s CERT-In Cyber Crisis Management Plan assessment with the CISO: scanned web applications and the network, discussed fallback scenarios, and completed the questionnaire. The institute received a 3+ rating.</li>
-    <li>Found 10+ vulnerabilities in institutional web applications with OWASP ZAP and Burp Suite, including a critical redirection flaw, 3+ medium and 3+ low findings, and informational items such as server version disclosure.</li>
-    <li>Cut installation and deployment time by 80% by automating server management with Ansible.</li>
-    <li>Led development, deployment, and maintenance of the institute’s website.</li>
+    <li>Participated in access-control review activities to identify excessive permissions and strengthen control effectiveness.</li>
+    <li>Worked with stakeholders to address findings, document exceptions, and support remediation efforts.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <h3>Cyber Crisis Management Support</h3>
+  <ul>
+    <li>Supported cyber-resilience assessments and security reviews aligned with institutional cybersecurity requirements.</li>
+    <li>Contributed to risk discussions, recovery planning, and security-control evaluations.</li>
+  </ul>
+</div>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <h3>Developer | HDFC Securities</h3>
+  <p class="meta">Mumbai | Aug 2022 – Aug 2024</p>
+
+  <ul>
+    <li>Collaborated with Information Security teams to reproduce, investigate, and remediate security findings across web applications and APIs.</li>
+
+    <li>Validated security fixes and supported reassessment activities following remediation.</li>
+
+    <li>Performed application testing against OWASP Top 10 guidance and regulatory requirements during onboarding-platform enhancement activities.</li>
+
+    <li>Developed and maintained customer onboarding applications supporting retail and NRI customer journeys.</li>
+
+    <li>Supported integrations with external financial service providers participating in customer onboarding and regulatory-verification workflows.</li>
+
+    <li>Designed and developed a proof-of-concept centralized onboarding platform to streamline verification and KYC processes.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <h3>Website Development Club | IIIT Tiruchirappalli</h3>
+  <p class="meta">Technical Contributions | Dec 2024 – May 2026</p>
+
+  <ul>
+    <li>Contributed to website development, deployment, and maintenance activities.</li>
+
+    <li>Supported security reviews of institutional web applications using OWASP ZAP and Burp Suite under faculty and security-team guidance.</li>
+
+    <li>Participated in cybersecurity assessment and cyber-crisis-management review activities.</li>
+
+    <li>Automated server-administration tasks using Ansible to improve deployment efficiency.</li>
   </ul>
 </div>
 
@@ -113,25 +186,77 @@ footer{margin-top:70px;color:var(--muted);font-size:.93rem}
   </ul>
 </div>
 
-<h2>Research</h2>
-<p><strong>Designing a Distributed Ledger-Enabled Trust-Aware Federated Learning Framework for Auditable Backdoor Detection in Collaborative Intrusion Detection Systems.</strong> First author and presenter at ICIDTSM 2026, IIT Madras (July 2026). Published in the conference Book of Abstracts.</p>
-<p>Reviewer for AICTA 2026, covering submissions on AI security.</p>
+<h2>Security Projects</h2>
+
+<div class="job">
+  <h3>SFLM</h3>
+  <p>
+    Practical environment for studying OWASP Top 10 vulnerabilities, secure coding practices,
+    vulnerability remediation techniques, and application-security testing workflows.
+  </p>
+</div>
+
+
+</div>
+
+<h2>Research & Publications</h2>
+
+<p>
+<strong>Designing a Distributed Ledger-Enabled Trust-Aware Federated Learning Framework
+for Auditable Backdoor Detection in Collaborative Intrusion Detection Systems.</strong>
+First author and presenter at ICIDTSM 2026, IIT Madras.
+</p>
+
+<p>
+Reviewer for AICTA 2026, contributing reviews focused on AI security and trustworthy AI systems.
+</p>
+
+<p>
+Research interests include AI Security, Adversarial Machine Learning,
+Federated Learning Security, Trust Frameworks, and Cybersecurity Governance.
+</p>
 
 <h2>Open source</h2>
 <p>Hacktoberfest 2025 Super Contributor: 11 full-stack and frontend pull requests across five projects. The badge and the pull requests are on <a href="https://github.com/Anurag-Bansode">my GitHub profile</a>.</p>
 
 <h2>Learning right now</h2>
 <ul>
-  <li>Information Security Analyst Professional Certificate, EC-Council (Coursera), finishing 26 Nov 2026.</li>
+  <li>Information Security Analyst Professional Certificate, EC-Council (Coursera) | Completed </li>
   <li>SQL injection attacks and bug bounty hunting courses, with practice in PortSwigger Web Security Academy labs. Write-ups will be added here as I finish them.</li>
 </ul>
 
 <h2>Skills</h2>
+
 <dl class="skills">
-  <dt>Security testing</dt><dd>Burp Suite, OWASP ZAP, OpenVAS, Metasploit, Wireshark, SAST/DAST</dd>
-  <dt>Standards</dt><dd>OWASP Top 10, CERT-In, PFRDA</dd>
-  <dt>Infrastructure</dt><dd>AWS, Google Cloud Platform, Ansible, Docker, IIS, Grafana</dd>
-  <dt>Development</dt><dd>Python, JavaScript, TypeScript, C#, Bash; Angular, .NET, Django, Flask</dd>
+  <dt>Information Security</dt>
+  <dd>
+    Vulnerability Management, Security Governance, Risk Assessment,
+    Access Reviews, Security Testing, Incident Analysis
+  </dd>
+
+  <dt>Application Security</dt>
+  <dd>
+    OWASP Top 10, Secure Development Concepts,
+    Vulnerability Remediation, Security Testing
+  </dd>
+
+  <dt>Tools</dt>
+  <dd>
+    Burp Suite, OWASP ZAP, OpenVAS, Wireshark,
+    Git, Linux
+  </dd>
+
+  <dt>Cloud & Infrastructure</dt>
+  <dd>
+    AWS, Google Cloud Platform, Docker,
+    Ansible, IIS, Grafana
+  </dd>
+
+  <dt>Development</dt>
+  <dd>
+    Python, JavaScript, TypeScript,
+    C#, Bash, Angular, .NET, Django, Flask
+  </dd>
 </dl>
 
 <h2>Education</h2>
